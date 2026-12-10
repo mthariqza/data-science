@@ -8,8 +8,8 @@ Proyek akhir Tugas Kelompok Data Science — **Minat Manajemen Informasi 261, Un
 
 ## Anggota Kelompok
 1. **Mochamad Thariq Zahir Abdillah**
-2. **Wahyuni Edsa**
-3. **Aulia**
+2. **Nurfikriyah Auliani**
+3. **Wahyuni Edsa Safira**
 
 ---
 
